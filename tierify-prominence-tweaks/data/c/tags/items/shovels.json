@@ -1,0 +1,10 @@
+{
+    "replace": false,
+    "values": [
+        "onlyexcavators:diamond_excavator",
+        "onlyexcavators:gold_excavator",
+        "onlyexcavators:iron_excavator",
+        "onlyexcavators:stone_excavator",
+        "onlyexcavators:netherite_excavator"
+    ]
+}
