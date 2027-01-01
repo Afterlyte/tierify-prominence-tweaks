@@ -11,15 +11,18 @@
     },
     "attributes": [
         {
-            "type": "tiered:generic.durable",
+            "type": "generic.luck",
             "modifier": {
-                "name": "tiered:uncommon_fishing_2",
-                "operation": "MULTIPLY_BASE",
-                "amount": 0.1
+                "name": "tiered:rare_fishing_2",
+                "operation": "ADDITION",
+                "amount": 0.5
             },
             "optional_equipment_slots": [
                 "MAINHAND"
             ]
         }
-    ]
+    ],
+    "nbtValues": {
+        "durable": 0
+    }
 }

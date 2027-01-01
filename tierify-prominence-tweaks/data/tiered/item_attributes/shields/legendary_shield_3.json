@@ -23,11 +23,11 @@
             ]
         },
         {
-            "type": "generic.knockback_resistance",
+            "type": "generic.armor_toughness",
             "modifier": {
                 "name": "tiered:legendary_shield_3",
                 "operation": "ADDITION",
-                "amount": 0.4
+                "amount": 2
             },
             "optional_equipment_slots": [
                 "MAINHAND",

@@ -23,11 +23,11 @@
             ]
         },
         {
-            "type": "generic.knockback_resistance",
+            "type": "generic.armor_toughness",
             "modifier": {
                 "name": "tiered:epic_shield_3",
                 "operation": "ADDITION",
-                "amount": 0.3
+                "amount": 1.5
             },
             "optional_equipment_slots": [
                 "MAINHAND",

@@ -28,7 +28,7 @@
             ]
         },
         {
-            "type": "generic.movement_speed",
+            "type": "ranged_weapon:haste",
             "modifier": {
                 "name": "tiered:mythic_ranged_4",
                 "operation": "MULTIPLY_BASE",
