@@ -38,7 +38,18 @@
             "modifier": {
                 "name": "tiered:rare_staffwand_1",
                 "operation": "MULTIPLY_BASE",
-                "amount": 0.04
+                "amount": 0.02
+            },
+            "optional_equipment_slots": [
+                "MAINHAND"
+            ]
+        },
+        {
+            "type": "spell_power:critical_damage",
+            "modifier": {
+                "name": "tiered:rare_staffwand_1",
+                "operation": "MULTIPLY_BASE",
+                "amount": 0.05
             },
             "optional_equipment_slots": [
                 "MAINHAND"
